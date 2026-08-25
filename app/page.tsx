@@ -347,7 +347,7 @@ export default function SmartSuppliersPOS() {
             <div className="flex justify-between items-center mb-6">
               <h2 className="text-2xl font-bold">Daily Sales Report</h2>
               <button onClick={manuallyTriggerDailyEmail} className="bg-orange-600 text-white px-4 py-2 rounded font-bold hover:bg-orange-700 shadow flex items-center gap-2">
-                ✉️ Send Report to clausiasmark@gmail.com
+                ✉️ Send Report to briantyson72@gmail.com
               </button>
             </div>
             
